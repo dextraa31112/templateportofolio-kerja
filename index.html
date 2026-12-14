@@ -1,0 +1,1102 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CRISTIANO RONALDO — Profil &amp; Arsip Karier</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background-color: #0A0A0A;
+      color: #FFFFFF;
+    }
+    .font-editorial {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+    .photo-tuxedo {
+      object-fit: cover;
+      object-position: 50% 14%;
+    }
+    .photo-pitch {
+      object-fit: cover;
+      object-position: 62% 22%;
+    }
+    .crop-stage-bg {
+      background-color: #171717;
+      background-image: radial-gradient(#333333 1px, transparent 1px);
+      background-size: 16px 16px;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-amber-200 selection:text-stone-950">
+
+  <!-- ==================== 1. HERO SECTION ==================== -->
+  <section id="beranda" class="text-white transition-colors duration-300" style="background-color: #6B0F10;">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 min-h-[88vh]">
+
+      <!-- Kolom Tipografi Kiri -->
+      <div class="lg:col-span-7 px-6 sm:px-12 lg:px-14 py-10 sm:py-14 flex flex-col justify-between">
+        <!-- Header Minimalis -->
+        <div class="flex items-center justify-between gap-4">
+          <span id="txt-kicker" class="text-[11px] font-medium tracking-[0.26em] uppercase text-white/80 whitespace-nowrap">
+            PORTUGAL &bull; #7 &bull; BALLON D'OR
+          </span>
+          <nav class="hidden sm:flex items-center gap-6 text-[11px] tracking-[0.2em] uppercase text-white/75">
+            <a href="#tentang" class="hover:text-white transition whitespace-nowrap">Tentang</a>
+            <a href="#prestasi" class="hover:text-white transition whitespace-nowrap">Prestasi</a>
+            <a href="#kontak" class="hover:text-white transition whitespace-nowrap">Kontak</a>
+          </nav>
+        </div>
+
+        <!-- Judul Nama Utama -->
+        <div class="my-14 lg:my-0">
+          <h1 id="txt-nama" class="font-editorial uppercase text-6xl sm:text-8xl xl:text-[108px] font-semibold leading-[0.88] tracking-tight">
+            CRISTIANO<br />
+            <span class="italic font-normal text-white/95">RONALDO</span>
+          </h1>
+          <p id="txt-hero-sub" class="mt-6 max-w-md text-xs sm:text-sm leading-relaxed text-white/80 font-normal">
+            Penyerang dan kapten Tim Nasional Portugal. Lima kali peraih Ballon d'Or dengan lebih dari 900 gol resmi di level klub dan internasional.
+          </p>
+        </div>
+
+        <!-- Bar Bawah -->
+        <div class="pt-5 border-t border-white/25 flex flex-wrap items-center justify-between gap-3 text-[10px] sm:text-[11px] tracking-[0.22em] uppercase text-white/85">
+          <span id="txt-profesi">PENYERANG &amp; KAPTEN TIMNAS</span>
+          <span id="txt-sublabel">ARSIP PORTOFOLIO</span>
+        </div>
+      </div>
+
+      <!-- Kolom Foto Utama Kanan -->
+      <div class="lg:col-span-5 relative bg-neutral-950 min-h-[480px] sm:min-h-[580px] lg:min-h-full overflow-hidden border-t lg:border-t-0 lg:border-l border-white/15">
+        <img id="img-hero"
+             src="/src/assets/images/athlete_hero_portrait_1797258403795.jpg"
+             alt="Foto Utama Portofolio"
+             referrerpolicy="no-referrer"
+             onerror="handleImgFallback(this, 'CRISTIANO RONALDO', '5x Ballon d\'Or Winner')"
+             class="w-full h-full photo-tuxedo transition duration-700 hover:scale-[1.02]" />
+        <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 via-black/25 to-transparent p-6 flex items-end justify-between">
+          <div>
+            <span id="txt-card-label" class="block text-[10px] tracking-[0.24em] uppercase text-white/70">PENGHARGAAN INDIVIDU</span>
+            <span id="txt-card-title" class="font-editorial italic text-xl text-white">5&times; Ballon d'Or Winner</span>
+          </div>
+          <span id="txt-monogram-hero" class="text-[11px] font-mono tracking-widest text-white/80 border border-white/30 px-2.5 py-1">CR7</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== 2. TENTANG SAYA ==================== -->
+  <section id="tentang" class="text-[#141414] py-20 sm:py-28 transition-colors duration-300" style="background-color: #DFD3C8;">
+    <div class="max-w-6xl mx-auto px-6 sm:px-12 lg:px-14 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+
+      <!-- Kolom Foto Tunggal dengan Bingkai Editorial -->
+      <div class="lg:col-span-5">
+        <div class="relative max-w-sm mx-auto lg:max-w-none">
+          <div id="tentang-frame-outline" class="hidden sm:block absolute -top-3 -left-3 w-full h-full border border-[#6B0F10]/35 pointer-events-none"></div>
+
+          <div class="relative aspect-[3/4] overflow-hidden bg-neutral-900 shadow-xl">
+            <img id="img-tentang"
+                 src="/src/assets/images/athlete_match_action_1797258404364.jpg"
+                 alt="Foto Profil Tentang Saya"
+                 referrerpolicy="no-referrer"
+                 onerror="handleImgFallback(this, 'TENTANG SAYA', 'Perjalanan Karier')"
+                 class="w-full h-full photo-pitch transition duration-700 hover:scale-[1.02]" />
+          </div>
+
+          <div id="badge-inisial"
+               class="absolute -bottom-4 -right-4 w-14 h-14 text-white font-editorial italic text-xl flex items-center justify-center shadow-lg"
+               style="background-color: #6B0F10;">
+            CR7
+          </div>
+        </div>
+      </div>
+
+      <!-- Kolom Narasi & Data Karier -->
+      <div class="lg:col-span-7 space-y-8">
+        <div>
+          <span id="txt-tentang-kicker" class="block text-[11px] font-semibold tracking-[0.25em] uppercase text-[#6B0F10] mb-3">
+            PROFIL &amp; PERJALANAN
+          </span>
+          <h2 class="font-editorial uppercase text-5xl sm:text-6xl lg:text-7xl font-semibold leading-[0.92] text-[#0F0F0F]">
+            TENTANG SAYA
+          </h2>
+        </div>
+
+        <p id="txt-bio" class="text-sm sm:text-[15px] leading-[1.85] text-neutral-800 font-normal">
+          Lahir di Funchal, Madeira, perjalanan saya di dunia sepak bola dimulai dari lapangan kecil hingga panggung terbesar Eropa dan dunia. Selama lebih dari dua dekade membela Sporting CP, Manchester United, Real Madrid, Juventus, Al-Nassr, serta Tim Nasional Portugal, fokus saya selalu sederhana: menjaga konsistensi di level tertinggi dan memenangkan setiap kompetisi yang saya ikuti.
+        </p>
+
+        <!-- Data Ringkas 2x2 -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-10 gap-y-5 pt-6 border-t border-black/15">
+          <div>
+            <span class="block text-[10px] font-semibold tracking-[0.22em] uppercase text-black/55">Nama Lengkap</span>
+            <p id="bio-nama-lengkap" class="text-sm font-medium text-[#0F0F0F] mt-1">Cristiano Ronaldo dos Santos Aveiro</p>
+          </div>
+          <div>
+            <span class="block text-[10px] font-semibold tracking-[0.22em] uppercase text-black/55">Kelahiran / Domisili</span>
+            <p id="bio-kelahiran" class="text-sm font-medium text-[#0F0F0F] mt-1">5 Februari 1985 &mdash; Madeira, Portugal</p>
+          </div>
+          <div>
+            <span class="block text-[10px] font-semibold tracking-[0.22em] uppercase text-black/55">Peran &amp; Fokus</span>
+            <p id="bio-posisi" class="text-sm font-medium text-[#0F0F0F] mt-1">Penyerang / Kapten (#7)</p>
+          </div>
+          <div>
+            <span class="block text-[10px] font-semibold tracking-[0.22em] uppercase text-black/55">Pencapaian Utama</span>
+            <p id="bio-prestasi" class="text-sm font-medium text-[#0F0F0F] mt-1">5&times; Ballon d'Or &bull; 5&times; UCL &bull; Euro 2016</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== 3. PRESTASI & MOMEN IKONIK ==================== -->
+  <section id="prestasi" class="text-white py-20 sm:py-28 transition-colors duration-300" style="background-color: #0A0A0A;">
+    <div class="max-w-6xl mx-auto px-6 sm:px-12 lg:px-14">
+
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-10 border-b border-white/15">
+        <div>
+          <span class="block text-[11px] tracking-[0.25em] uppercase text-white/55 mb-2">JEJAK KARIER</span>
+          <h2 class="font-editorial uppercase text-5xl sm:text-6xl lg:text-7xl font-semibold leading-[0.92]">
+            PRESTASI &amp; MOMEN
+          </h2>
+        </div>
+        <p class="text-[11px] tracking-[0.22em] uppercase text-white/60">ARSIP TERPILIH</p>
+      </div>
+
+      <!-- 2 Foto Utama -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10 mt-12">
+        <figure class="group space-y-4 cursor-pointer" onclick="openLightbox(0)">
+          <div class="aspect-[4/5] overflow-hidden bg-neutral-900 border border-white/10">
+            <img id="img-gallery-1"
+                 src="/src/assets/images/athlete_hero_portrait_1797258403795.jpg"
+                 alt="Sorotan 01"
+                 referrerpolicy="no-referrer"
+                 onerror="handleImgFallback(this, '01 / PENGHARGAAN DUNIA', 'Lima Gelar Ballon d\'Or')"
+                 class="w-full h-full photo-tuxedo transition duration-700 group-hover:scale-[1.03]" />
+          </div>
+          <figcaption class="flex items-baseline justify-between gap-4 pt-1 border-b border-white/15 pb-4">
+            <div>
+              <span class="text-[10px] tracking-[0.22em] uppercase text-amber-300/90 block">01 / PENGHARGAAN DUNIA</span>
+              <h3 id="gal-1-title" class="font-editorial text-2xl text-white mt-0.5">Lima Gelar Ballon d'Or</h3>
+            </div>
+            <span id="gal-1-year" class="text-xs text-white/55 shrink-0">2008 &ndash; 2017</span>
+          </figcaption>
+        </figure>
+
+        <figure class="group space-y-4 cursor-pointer" onclick="openLightbox(1)">
+          <div class="aspect-[4/5] overflow-hidden bg-neutral-900 border border-white/10">
+            <img id="img-gallery-2"
+                 src="/src/assets/images/athlete_match_action_1797258404364.jpg"
+                 alt="Sorotan 02"
+                 referrerpolicy="no-referrer"
+                 onerror="handleImgFallback(this, '02 / REKOR KLUB', '450 Gol Bersama Real Madrid CF')"
+                 class="w-full h-full photo-pitch transition duration-700 group-hover:scale-[1.03]" />
+          </div>
+          <figcaption class="flex items-baseline justify-between gap-4 pt-1 border-b border-white/15 pb-4">
+            <div>
+              <span class="text-[10px] tracking-[0.22em] uppercase text-amber-300/90 block">02 / REKOR KLUB</span>
+              <h3 id="gal-2-title" class="font-editorial text-2xl text-white mt-0.5">450 Gol Bersama Real Madrid CF</h3>
+            </div>
+            <span id="gal-2-year" class="text-xs text-white/55 shrink-0">2009 &ndash; 2018</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <!-- Tabel Linimasa Karier -->
+      <div class="mt-16 divide-y divide-white/15 border-y border-white/15">
+        <div class="py-5 grid grid-cols-1 sm:grid-cols-12 gap-2 sm:gap-4 items-baseline hover:bg-white/[0.02] px-2 transition">
+          <span class="sm:col-span-3 text-xs font-mono tracking-wider text-white/55">2003 &mdash; 2009</span>
+          <span class="sm:col-span-4 font-editorial text-2xl text-white">Manchester United</span>
+          <span class="sm:col-span-5 text-xs sm:text-sm text-white/75">3&times; Premier League, 1&times; UEFA Champions League, Ballon d'Or 2008</span>
+        </div>
+        <div class="py-5 grid grid-cols-1 sm:grid-cols-12 gap-2 sm:gap-4 items-baseline hover:bg-white/[0.02] px-2 transition">
+          <span class="sm:col-span-3 text-xs font-mono tracking-wider text-white/55">2009 &mdash; 2018</span>
+          <span class="sm:col-span-4 font-editorial text-2xl text-white">Real Madrid CF</span>
+          <span class="sm:col-span-5 text-xs sm:text-sm text-white/75">4&times; UEFA Champions League, 2&times; La Liga, Top Skor Sepanjang Masa Klub</span>
+        </div>
+        <div class="py-5 grid grid-cols-1 sm:grid-cols-12 gap-2 sm:gap-4 items-baseline hover:bg-white/[0.02] px-2 transition">
+          <span class="sm:col-span-3 text-xs font-mono tracking-wider text-white/55">2018 &mdash; 2021</span>
+          <span class="sm:col-span-4 font-editorial text-2xl text-white">Juventus FC</span>
+          <span class="sm:col-span-5 text-xs sm:text-sm text-white/75">2&times; Scudetto Serie A, Top Skor Serie A (Capocannoniere)</span>
+        </div>
+        <div class="py-5 grid grid-cols-1 sm:grid-cols-12 gap-2 sm:gap-4 items-baseline hover:bg-white/[0.02] px-2 transition">
+          <span class="sm:col-span-3 text-xs font-mono tracking-wider text-white/55">2003 &mdash; KINI</span>
+          <span class="sm:col-span-4 font-editorial text-2xl text-white">Tim Nasional Portugal</span>
+          <span class="sm:col-span-5 text-xs sm:text-sm text-white/75">Juara Euro 2016, UEFA Nations League 2019, 900+ Gol Karier Resmi</span>
+        </div>
+      </div>
+
+      <!-- Footer -->
+      <footer id="kontak" class="mt-16 pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-[11px] tracking-[0.2em] uppercase text-white/65">
+        <div>
+          <span id="txt-footer-brand" class="text-white font-semibold">CRISTIANO RONALDO</span> &bull; PORTOFOLIO RESMI
+        </div>
+        <div class="flex flex-wrap items-center gap-5">
+          <a id="link-ig" href="https://www.instagram.com/cristiano/" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">Instagram (@cristiano)</a>
+          <span id="footer-editor-actions" class="flex flex-wrap items-center gap-5">
+            <button type="button" onclick="toggleEditor(true)" class="text-white/90 hover:text-white underline underline-offset-4 transition">
+              Edit &amp; Lock Gambar
+            </button>
+            <button type="button" onclick="lockAndExportWeb()" class="px-3.5 py-2 bg-emerald-600 hover:bg-emerald-500 text-white font-semibold rounded transition">
+              Export Web (.html)
+            </button>
+          </span>
+        </div>
+      </footer>
+
+    </div>
+  </section>
+
+  <!-- ==================== LIGHTBOX GALERI ==================== -->
+  <div id="gallery-lightbox" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/90 backdrop-blur-sm p-4 sm:p-8" role="dialog" aria-modal="true" aria-labelledby="lb-title">
+    <div class="relative max-w-4xl w-full bg-neutral-950 border border-white/15 rounded-xl overflow-hidden shadow-2xl">
+      <button type="button" onclick="closeLightbox()" aria-label="Tutup pratinjau"
+              class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-black/80 hover:bg-white text-white hover:text-black flex items-center justify-center text-sm font-semibold transition">
+        ✕
+      </button>
+      <div class="grid grid-cols-1 md:grid-cols-12">
+        <div class="md:col-span-7 bg-black flex items-center justify-center min-h-[280px] sm:min-h-[380px]">
+          <img id="lb-img" src="" alt="" referrerpolicy="no-referrer" class="w-full h-full max-h-[70vh] object-cover" />
+        </div>
+        <div class="md:col-span-5 p-6 sm:p-8 flex flex-col justify-between gap-6">
+          <div class="space-y-3">
+            <p id="lb-meta" class="text-[11px] tracking-[0.2em] uppercase text-amber-300"></p>
+            <h3 id="lb-title" class="font-editorial text-3xl sm:text-4xl text-white leading-tight"></h3>
+            <p id="lb-desc" class="text-xs sm:text-sm text-neutral-300 leading-relaxed"></p>
+          </div>
+          <div class="flex items-center justify-between pt-4 border-t border-white/10">
+            <button type="button" onclick="stepLightbox(-1)" class="px-4 py-2 rounded bg-neutral-900 hover:bg-neutral-800 border border-white/15 text-[11px] uppercase tracking-wider text-white transition">
+              Sebelumnya
+            </button>
+            <button type="button" onclick="stepLightbox(1)" class="px-4 py-2 rounded bg-neutral-900 hover:bg-neutral-800 border border-white/15 text-[11px] uppercase tracking-wider text-white transition">
+              Berikutnya
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== PANEL EDITOR & LOCK TEMPLATE ==================== -->
+  <aside id="editor-drawer" class="fixed inset-y-0 right-0 z-50 w-full sm:w-[430px] bg-neutral-950 text-white border-l border-white/15 shadow-2xl transform translate-x-full transition-transform duration-300 flex flex-col">
+    <div class="px-5 py-4 border-b border-white/15 flex items-center justify-between bg-neutral-900">
+      <div>
+        <h3 class="text-xs font-semibold tracking-[0.2em] uppercase">Lock Gambar &amp; Export Web</h3>
+        <p class="text-[10px] text-neutral-400 mt-0.5">Kunci foto &amp; teks menjadi default file HTML baru</p>
+      </div>
+      <button type="button" onclick="toggleEditor(false)" class="px-2.5 py-1 text-xs border border-white/20 rounded hover:bg-white/10">Tutup</button>
+    </div>
+
+    <div class="flex-1 overflow-y-auto p-5 space-y-4 text-xs">
+      <!-- Upload & Lock Foto -->
+      <div class="p-3.5 rounded-lg bg-neutral-900 border border-white/10 space-y-3">
+        <div class="flex items-center justify-between">
+          <span class="text-[10px] font-semibold uppercase tracking-wider text-amber-300">1. Upload &amp; Lock Gambar</span>
+          <span id="lock-status-badge" class="text-[10px] px-2 py-0.5 rounded bg-white/10 text-neutral-300">Default Aktif</span>
+        </div>
+
+        <div class="space-y-1.5">
+          <label class="block text-[10px] uppercase text-neutral-400">Foto 1 (Hero Utama &amp; Galeri 01)</label>
+          <input id="input-photo-1" type="file" accept="image/*" onchange="replacePhoto(event, 1)" class="w-full text-[11px] text-neutral-400 file:mr-2 file:py-1.5 file:px-3 file:rounded file:border-0 file:bg-white file:text-black file:font-semibold cursor-pointer" />
+          <div class="flex gap-2 pt-1">
+            <button type="button" onclick="openCropForSlot(1)" class="px-2.5 py-1 rounded bg-neutral-800 hover:bg-neutral-700 text-[10px] uppercase tracking-wider text-white">Crop Foto 1</button>
+            <button type="button" onclick="resetSinglePhoto(1)" class="px-2.5 py-1 rounded bg-neutral-800 hover:bg-neutral-700 text-[10px] uppercase tracking-wider text-neutral-300">Reset Foto 1</button>
+          </div>
+        </div>
+
+        <div class="space-y-1.5 pt-2 border-t border-white/10">
+          <label class="block text-[10px] uppercase text-neutral-400">Foto 2 (Bagian Tentang Saya &amp; Galeri 02)</label>
+          <input id="input-photo-2" type="file" accept="image/*" onchange="replacePhoto(event, 2)" class="w-full text-[11px] text-neutral-400 file:mr-2 file:py-1.5 file:px-3 file:rounded file:border-0 file:bg-white file:text-black file:font-semibold cursor-pointer" />
+          <div class="flex gap-2 pt-1">
+            <button type="button" onclick="openCropForSlot(2)" class="px-2.5 py-1 rounded bg-neutral-800 hover:bg-neutral-700 text-[10px] uppercase tracking-wider text-white">Crop Foto 2</button>
+            <button type="button" onclick="resetSinglePhoto(2)" class="px-2.5 py-1 rounded bg-neutral-800 hover:bg-neutral-700 text-[10px] uppercase tracking-wider text-neutral-300">Reset Foto 2</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Edit Teks Profil -->
+      <div class="p-3.5 rounded-lg bg-neutral-900 border border-white/10 space-y-3">
+        <span class="block text-[10px] font-semibold uppercase tracking-wider text-amber-300">2. Sesuaikan Teks Profil</span>
+
+        <div class="grid grid-cols-2 gap-2">
+          <div>
+            <label class="block text-[10px] uppercase text-neutral-400 mb-1">Nama Depan</label>
+            <input id="ed-first" type="text" value="CRISTIANO" oninput="syncInputsToState()" class="w-full bg-neutral-950 border border-white/15 rounded px-3 py-2 text-white" />
+          </div>
+          <div>
+            <label class="block text-[10px] uppercase text-neutral-400 mb-1">Nama Belakang</label>
+            <input id="ed-last" type="text" value="RONALDO" oninput="syncInputsToState()" class="w-full bg-neutral-950 border border-white/15 rounded px-3 py-2 text-white" />
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-2">
+          <div>
+            <label class="block text-[10px] uppercase text-neutral-400 mb-1">Monogram / Inisial</label>
+            <input id="ed-monogram" type="text" value="CR7" oninput="syncInputsToState()" class="w-full bg-neutral-950 border border-white/15 rounded px-3 py-2 text-white" />
+          </div>
+          <div>
+            <label class="block text-[10px] uppercase text-neutral-400 mb-1">Kicker Atas</label>
+            <input id="ed-kicker" type="text" value="PORTUGAL • #7 • BALLON D'OR" oninput="syncInputsToState()" class="w-full bg-neutral-950 border border-white/15 rounded px-3 py-2 text-white" />
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-[10px] uppercase text-neutral-400 mb-1">Ringkasan Hero</label>
+          <textarea id="ed-hero-sub" rows="2" oninput="syncInputsToState()" class="w-full bg-neutral-950 border border-white/15 rounded px-3 py-2 text-white">Penyerang dan kapten Tim Nasional Portugal. Lima kali peraih Ballon d'Or dengan lebih dari 900 gol resmi di level klub dan internasional.</textarea>
+        </div>
+
+        <div class="grid grid-cols-2 gap-2">
+          <div>
+            <label class="block text-[10px] uppercase text-neutral-400 mb-1">Peran (Bar Bawah)</label>
+            <input id="ed-profesi" type="text" value="PENYERANG &amp; KAPTEN TIMNAS" oninput="syncInputsToState()" class="w-full bg-neutral-950 border border-white/15 rounded px-3 py-2 text-white" />
+          </div>
+          <div>
+            <label class="block text-[10px] uppercase text-neutral-400 mb-1">Label Kanan</label>
+            <input id="ed-sublabel" type="text" value="ARSIP PORTOFOLIO" oninput="syncInputsToState()" class="w-full bg-neutral-950 border border-white/15 rounded px-3 py-2 text-white" />
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-2">
+          <div>
+            <label class="block text-[10px] uppercase text-neutral-400 mb-1">Label Kartu Foto</label>
+            <input id="ed-card-label" type="text" value="PENGHARGAAN INDIVIDU" oninput="syncInputsToState()" class="w-full bg-neutral-950 border border-white/15 rounded px-3 py-2 text-white" />
+          </div>
+          <div>
+            <label class="block text-[10px] uppercase text-neutral-400 mb-1">Judul Kartu Foto</label>
+            <input id="ed-card-title" type="text" value="5× Ballon d'Or Winner" oninput="syncInputsToState()" class="w-full bg-neutral-950 border border-white/15 rounded px-3 py-2 text-white" />
+          </div>
+        </div>
+
+        <div class="pt-2 border-t border-white/10 space-y-2">
+          <label class="block text-[10px] uppercase text-neutral-400">Narasi Tentang Saya</label>
+          <textarea id="ed-bio" rows="3" oninput="syncInputsToState()" class="w-full bg-neutral-950 border border-white/15 rounded px-3 py-2 text-white">Lahir di Funchal, Madeira, perjalanan saya di dunia sepak bola dimulai dari lapangan kecil hingga panggung terbesar Eropa dan dunia. Selama lebih dari dua dekade membela Sporting CP, Manchester United, Real Madrid, Juventus, Al-Nassr, serta Tim Nasional Portugal, fokus saya selalu sederhana: menjaga konsistensi di level tertinggi dan memenangkan setiap kompetisi yang saya ikuti.</textarea>
+
+          <div class="grid grid-cols-2 gap-2">
+            <div>
+              <label class="block text-[10px] uppercase text-neutral-400 mb-1">Nama Lengkap</label>
+              <input id="ed-nama-lengkap" type="text" value="Cristiano Ronaldo dos Santos Aveiro" oninput="syncInputsToState()" class="w-full bg-neutral-950 border border-white/15 rounded px-3 py-2 text-white" />
+            </div>
+            <div>
+              <label class="block text-[10px] uppercase text-neutral-400 mb-1">Kelahiran / Domisili</label>
+              <input id="ed-kelahiran" type="text" value="5 Februari 1985 — Madeira, Portugal" oninput="syncInputsToState()" class="w-full bg-neutral-950 border border-white/15 rounded px-3 py-2 text-white" />
+            </div>
+            <div>
+              <label class="block text-[10px] uppercase text-neutral-400 mb-1">Peran &amp; Fokus</label>
+              <input id="ed-posisi" type="text" value="Penyerang / Kapten (#7)" oninput="syncInputsToState()" class="w-full bg-neutral-950 border border-white/15 rounded px-3 py-2 text-white" />
+            </div>
+            <div>
+              <label class="block text-[10px] uppercase text-neutral-400 mb-1">Pencapaian Utama</label>
+              <input id="ed-prestasi" type="text" value="5× Ballon d'Or • 5× UCL • Euro 2016" oninput="syncInputsToState()" class="w-full bg-neutral-950 border border-white/15 rounded px-3 py-2 text-white" />
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-[10px] uppercase text-neutral-400 mb-1">URL Instagram</label>
+            <input id="ed-ig" type="url" value="https://www.instagram.com/cristiano/" oninput="syncInputsToState()" class="w-full bg-neutral-950 border border-white/15 rounded px-3 py-2 text-white" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Warna Blok -->
+      <div class="p-3.5 rounded-lg bg-neutral-900 border border-white/10 space-y-2.5">
+        <span class="block text-[10px] font-semibold uppercase tracking-wider text-amber-300">3. Palet Warna Blok</span>
+        <div class="grid grid-cols-3 gap-2">
+          <label class="bg-neutral-950 p-2 rounded border border-white/10 flex flex-col items-center gap-1 cursor-pointer">
+            <input id="ed-color-hero" type="color" value="#6B0F10" oninput="syncInputsToState()" class="w-8 h-8 bg-transparent border-0 cursor-pointer" />
+            <span class="text-[10px] text-neutral-300">Hero</span>
+          </label>
+          <label class="bg-neutral-950 p-2 rounded border border-white/10 flex flex-col items-center gap-1 cursor-pointer">
+            <input id="ed-color-tentang" type="color" value="#DFD3C8" oninput="syncInputsToState()" class="w-8 h-8 bg-transparent border-0 cursor-pointer" />
+            <span class="text-[10px] text-neutral-300">Tentang</span>
+          </label>
+          <label class="bg-neutral-950 p-2 rounded border border-white/10 flex flex-col items-center gap-1 cursor-pointer">
+            <input id="ed-color-prestasi" type="color" value="#0A0A0A" oninput="syncInputsToState()" class="w-8 h-8 bg-transparent border-0 cursor-pointer" />
+            <span class="text-[10px] text-neutral-300">Prestasi</span>
+          </label>
+        </div>
+      </div>
+    </div>
+
+    <div class="px-5 py-3.5 border-t border-white/15 bg-neutral-900 flex items-center justify-between gap-2">
+      <button type="button" onclick="resetAllState()" class="px-3 py-2 rounded border border-white/20 text-[11px] uppercase tracking-wider text-neutral-300 hover:bg-white/10">
+        Reset Default
+      </button>
+      <button type="button" onclick="lockAndExportWeb()" class="px-4 py-2 rounded bg-emerald-600 hover:bg-emerald-500 text-[11px] font-semibold uppercase tracking-wider text-white">
+        Lock &amp; Export (.html)
+      </button>
+    </div>
+  </aside>
+
+  <!-- ==================== MODAL CROP FOTO ==================== -->
+  <div id="crop-modal" class="fixed inset-0 z-[60] hidden items-center justify-center bg-black/90 backdrop-blur-sm p-4" role="dialog" aria-modal="true" aria-label="Crop Foto">
+    <div class="w-full max-w-xl bg-neutral-950 border border-white/20 rounded-xl overflow-hidden text-white shadow-2xl">
+      <div class="px-5 py-3.5 border-b border-white/15 flex items-center justify-between bg-neutral-900">
+        <div>
+          <h4 class="text-xs font-semibold uppercase tracking-widest">Atur &amp; Crop Foto</h4>
+          <p class="text-[11px] text-neutral-400">Geser foto, atur zoom, atau putar sebelum dikunci</p>
+        </div>
+        <button type="button" onclick="closeCropModal()" class="px-2.5 py-1 rounded border border-white/20 text-xs hover:bg-white/10">✕</button>
+      </div>
+
+      <div class="p-5 space-y-4">
+        <div id="crop-viewport" class="crop-stage-bg relative mx-auto w-full max-w-[340px] h-[420px] rounded-lg overflow-hidden border border-white/20 flex items-center justify-center cursor-grab active:cursor-grabbing select-none touch-none">
+          <canvas id="crop-preview-canvas" class="w-full h-full"></canvas>
+        </div>
+
+        <div class="flex items-center justify-between gap-4 text-xs">
+          <span class="text-neutral-300">Zoom (<span id="crop-zoom-val">100%</span>)</span>
+          <input id="crop-zoom-slider" type="range" min="1" max="3" step="0.05" value="1" oninput="setCropZoom(parseFloat(this.value))" class="flex-1 accent-emerald-500" />
+        </div>
+
+        <div class="flex items-center justify-between gap-2 text-[11px]">
+          <div class="flex gap-1.5">
+            <button type="button" onclick="rotateCrop(-90)" class="px-2.5 py-1.5 rounded bg-neutral-800 hover:bg-neutral-700 text-white">-90°</button>
+            <button type="button" onclick="rotateCrop(90)" class="px-2.5 py-1.5 rounded bg-neutral-800 hover:bg-neutral-700 text-white">+90°</button>
+          </div>
+          <button type="button" onclick="resetCropTransform()" class="px-2.5 py-1.5 rounded bg-neutral-800 hover:bg-neutral-700 text-neutral-300">Reset Posisi</button>
+        </div>
+      </div>
+
+      <div class="px-5 py-3.5 border-t border-white/15 bg-neutral-900 flex justify-end gap-2">
+        <button type="button" onclick="closeCropModal()" class="px-4 py-2 rounded bg-neutral-800 hover:bg-neutral-700 text-xs font-semibold">Batal</button>
+        <button type="button" onclick="applyCrop()" class="px-5 py-2 rounded bg-emerald-600 hover:bg-emerald-500 text-xs font-semibold text-white">Kunci Hasil Crop</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== TOAST NOTIFICATION ==================== -->
+  <div id="studio-toast" class="fixed bottom-5 right-5 z-[70] hidden items-center px-4 py-2.5 rounded-lg bg-neutral-900 border border-white/20 text-white text-xs shadow-xl">
+    <span id="studio-toast-msg">Tersimpan.</span>
+  </div>
+
+  <!-- ==================== SCRIPT UTAMA ==================== -->
+  <script id="studio-lock-script">
+    const STORAGE_KEY = "cr7_lock_export_v1";
+
+    const DEFAULT_PHOTO_1 = "/src/assets/images/athlete_hero_portrait_1797258403795.jpg";
+    const DEFAULT_PHOTO_2 = "/src/assets/images/athlete_match_action_1797258404364.jpg";
+
+    const DEFAULT_STATE = {
+      first: "CRISTIANO",
+      last: "RONALDO",
+      monogram: "CR7",
+      kicker: "PORTUGAL • #7 • BALLON D'OR",
+      heroSub: "Penyerang dan kapten Tim Nasional Portugal. Lima kali peraih Ballon d'Or dengan lebih dari 900 gol resmi di level klub dan internasional.",
+      profesi: "PENYERANG & KAPTEN TIMNAS",
+      sublabel: "ARSIP PORTOFOLIO",
+      cardLabel: "PENGHARGAAN INDIVIDU",
+      cardTitle: "5× Ballon d'Or Winner",
+      bio: "Lahir di Funchal, Madeira, perjalanan saya di dunia sepak bola dimulai dari lapangan kecil hingga panggung terbesar Eropa dan dunia. Selama lebih dari dua dekade membela Sporting CP, Manchester United, Real Madrid, Juventus, Al-Nassr, serta Tim Nasional Portugal, fokus saya selalu sederhana: menjaga konsistensi di level tertinggi dan memenangkan setiap kompetisi yang saya ikuti.",
+      namaLengkap: "Cristiano Ronaldo dos Santos Aveiro",
+      kelahiran: "5 Februari 1985 — Madeira, Portugal",
+      posisi: "Penyerang / Kapten (#7)",
+      prestasi: "5× Ballon d'Or • 5× UCL • Euro 2016",
+      igUrl: "https://www.instagram.com/cristiano/",
+      colorHero: "#6B0F10",
+      colorTentang: "#DFD3C8",
+      colorPrestasi: "#0A0A0A",
+      photo1: DEFAULT_PHOTO_1,
+      photo2: DEFAULT_PHOTO_2,
+      photo1Locked: false,
+      photo2Locked: false
+    };
+
+    let state = loadState();
+    let lbIndex = 0;
+
+    // Cropper state
+    let cropSlot = 1;
+    let cropImg = null;
+    let cropZoom = 1;
+    let cropRotation = 0;
+    let cropOffsetX = 0;
+    let cropOffsetY = 0;
+    let isDraggingCrop = false;
+    let dragStartX = 0;
+    let dragStartY = 0;
+
+    function clone(o) {
+      return JSON.parse(JSON.stringify(o));
+    }
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return clone(DEFAULT_STATE);
+        return Object.assign(clone(DEFAULT_STATE), JSON.parse(raw));
+      } catch (e) {
+        return clone(DEFAULT_STATE);
+      }
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch (e) {
+        showToast("Penyimpanan browser penuh, perubahan aktif di sesi ini.");
+      }
+    }
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function sanitizeUrl(url, fallback) {
+      const v = String(url || "").trim();
+      if (!v) return fallback || "#";
+      if (/^(https?:|mailto:|data:image\/|\/src\/assets\/)/i.test(v)) return v;
+      return fallback || "#";
+    }
+
+    function buildPlateSvg(title, subtitle) {
+      const svg = [
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">',
+        '<rect width="800" height="1000" fill="#171717"/>',
+        '<rect x="36" y="36" width="728" height="928" fill="none" stroke="#F59E0B" stroke-opacity="0.35" stroke-width="2"/>',
+        '<text x="64" y="470" fill="#FFFFFF" font-family="Cormorant Garamond, Georgia, serif" font-size="60" font-weight="600">' + title + '</text>',
+        '<text x="64" y="530" fill="#D4D4D4" font-family="Montserrat, Arial, sans-serif" font-size="24">' + subtitle + '</text>',
+        '</svg>'
+      ].join("");
+      return "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(svg);
+    }
+
+    function handleImgFallback(imgEl, title, subtitle) {
+      if (imgEl.dataset.fallbackDone === "1") return;
+      imgEl.dataset.fallbackDone = "1";
+      imgEl.src = buildPlateSvg(title || "ARSIP PORTOFOLIO", subtitle || "Visual Editorial");
+    }
+
+    function showToast(msg) {
+      const box = document.getElementById("studio-toast");
+      const txt = document.getElementById("studio-toast-msg");
+      if (!box || !txt) return;
+      txt.textContent = msg;
+      box.classList.remove("hidden");
+      box.classList.add("flex");
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(function () {
+        box.classList.add("hidden");
+        box.classList.remove("flex");
+      }, 2600);
+    }
+
+    function renderDOM() {
+      document.getElementById("beranda").style.backgroundColor = state.colorHero;
+      document.getElementById("tentang").style.backgroundColor = state.colorTentang;
+      document.getElementById("prestasi").style.backgroundColor = state.colorPrestasi;
+      document.getElementById("badge-inisial").style.backgroundColor = state.colorHero;
+      document.getElementById("txt-tentang-kicker").style.color = state.colorHero;
+
+      document.getElementById("txt-kicker").textContent = state.kicker;
+      document.getElementById("txt-nama").innerHTML = escapeHtml(state.first) + '<br /><span class="italic font-normal text-white/95">' + escapeHtml(state.last) + '</span>';
+      document.getElementById("txt-hero-sub").textContent = state.heroSub;
+      document.getElementById("txt-profesi").textContent = state.profesi;
+      document.getElementById("txt-sublabel").textContent = state.sublabel;
+      document.getElementById("txt-card-label").textContent = state.cardLabel;
+      document.getElementById("txt-card-title").textContent = state.cardTitle;
+      document.getElementById("txt-monogram-hero").textContent = state.monogram;
+      document.getElementById("badge-inisial").textContent = state.monogram;
+
+      document.getElementById("txt-bio").textContent = state.bio;
+      document.getElementById("bio-nama-lengkap").textContent = state.namaLengkap;
+      document.getElementById("bio-kelahiran").textContent = state.kelahiran;
+      document.getElementById("bio-posisi").textContent = state.posisi;
+      document.getElementById("bio-prestasi").textContent = state.prestasi;
+
+      document.getElementById("txt-footer-brand").textContent = (state.first + " " + state.last).trim();
+      document.getElementById("link-ig").href = sanitizeUrl(state.igUrl, "https://www.instagram.com/cristiano/");
+      document.title = (state.first + " " + state.last).trim() + " — Profil & Arsip Karier";
+
+      const p1 = sanitizeUrl(state.photo1, DEFAULT_PHOTO_1);
+      const p2 = sanitizeUrl(state.photo2, DEFAULT_PHOTO_2);
+      ["img-hero", "img-gallery-1"].forEach(function (id) {
+        const el = document.getElementById(id);
+        if (el) { el.dataset.fallbackDone = "0"; el.src = p1; }
+      });
+      ["img-tentang", "img-gallery-2"].forEach(function (id) {
+        const el = document.getElementById(id);
+        if (el) { el.dataset.fallbackDone = "0"; el.src = p2; }
+      });
+
+      const badge = document.getElementById("lock-status-badge");
+      if (badge) {
+        if (state.photo1Locked || state.photo2Locked) {
+          badge.textContent = "Gambar Terkunci";
+          badge.className = "text-[10px] px-2 py-0.5 rounded bg-emerald-600/30 text-emerald-300 border border-emerald-500/40";
+        } else {
+          badge.textContent = "Default Aktif";
+          badge.className = "text-[10px] px-2 py-0.5 rounded bg-white/10 text-neutral-300";
+        }
+      }
+    }
+
+    function syncStateToInputs() {
+      const pairs = {
+        "ed-first": state.first,
+        "ed-last": state.last,
+        "ed-monogram": state.monogram,
+        "ed-kicker": state.kicker,
+        "ed-hero-sub": state.heroSub,
+        "ed-profesi": state.profesi,
+        "ed-sublabel": state.sublabel,
+        "ed-card-label": state.cardLabel,
+        "ed-card-title": state.cardTitle,
+        "ed-bio": state.bio,
+        "ed-nama-lengkap": state.namaLengkap,
+        "ed-kelahiran": state.kelahiran,
+        "ed-posisi": state.posisi,
+        "ed-prestasi": state.prestasi,
+        "ed-ig": state.igUrl,
+        "ed-color-hero": state.colorHero,
+        "ed-color-tentang": state.colorTentang,
+        "ed-color-prestasi": state.colorPrestasi
+      };
+      Object.keys(pairs).forEach(function (id) {
+        const el = document.getElementById(id);
+        if (el && document.activeElement !== el) el.value = pairs[id] || "";
+      });
+    }
+
+    function syncInputsToState() {
+      state.first = document.getElementById("ed-first").value;
+      state.last = document.getElementById("ed-last").value;
+      state.monogram = document.getElementById("ed-monogram").value;
+      state.kicker = document.getElementById("ed-kicker").value;
+      state.heroSub = document.getElementById("ed-hero-sub").value;
+      state.profesi = document.getElementById("ed-profesi").value;
+      state.sublabel = document.getElementById("ed-sublabel").value;
+      state.cardLabel = document.getElementById("ed-card-label").value;
+      state.cardTitle = document.getElementById("ed-card-title").value;
+      state.bio = document.getElementById("ed-bio").value;
+      state.namaLengkap = document.getElementById("ed-nama-lengkap").value;
+      state.kelahiran = document.getElementById("ed-kelahiran").value;
+      state.posisi = document.getElementById("ed-posisi").value;
+      state.prestasi = document.getElementById("ed-prestasi").value;
+      state.igUrl = document.getElementById("ed-ig").value;
+      state.colorHero = document.getElementById("ed-color-hero").value;
+      state.colorTentang = document.getElementById("ed-color-tentang").value;
+      state.colorPrestasi = document.getElementById("ed-color-prestasi").value;
+      saveState();
+      renderDOM();
+    }
+
+    function toggleEditor(open) {
+      const drawer = document.getElementById("editor-drawer");
+      if (!drawer) return;
+      if (open) {
+        syncStateToInputs();
+        drawer.classList.remove("translate-x-full");
+      } else {
+        drawer.classList.add("translate-x-full");
+      }
+    }
+
+    function replacePhoto(event, slot) {
+      const file = event.target.files && event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function (ev) {
+        const dataUrl = ev.target.result;
+        if (slot === 1) {
+          state.photo1 = dataUrl;
+          state.photo1Locked = true;
+        } else {
+          state.photo2 = dataUrl;
+          state.photo2Locked = true;
+        }
+        saveState();
+        renderDOM();
+        showToast("Foto " + slot + " berhasil dikunci ke halaman.");
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function resetSinglePhoto(slot) {
+      if (slot === 1) {
+        state.photo1 = DEFAULT_PHOTO_1;
+        state.photo1Locked = false;
+        const inp = document.getElementById("input-photo-1");
+        if (inp) inp.value = "";
+      } else {
+        state.photo2 = DEFAULT_PHOTO_2;
+        state.photo2Locked = false;
+        const inp = document.getElementById("input-photo-2");
+        if (inp) inp.value = "";
+      }
+      saveState();
+      renderDOM();
+      showToast("Foto " + slot + " dikembalikan ke default.");
+    }
+
+    function resetAllState() {
+      state = clone(DEFAULT_STATE);
+      localStorage.removeItem(STORAGE_KEY);
+      const i1 = document.getElementById("input-photo-1");
+      const i2 = document.getElementById("input-photo-2");
+      if (i1) i1.value = "";
+      if (i2) i2.value = "";
+      renderDOM();
+      syncStateToInputs();
+      showToast("Semua teks & foto kembali ke pengaturan awal.");
+    }
+
+    // ==================== CROPPER MODAL ====================
+    function openCropForSlot(slot) {
+      cropSlot = slot;
+      const src = slot === 1 ? sanitizeUrl(state.photo1, DEFAULT_PHOTO_1) : sanitizeUrl(state.photo2, DEFAULT_PHOTO_2);
+      const img = new Image();
+      img.crossOrigin = "anonymous";
+      img.onload = function () {
+        cropImg = img;
+        cropZoom = 1;
+        cropRotation = 0;
+        cropOffsetX = 0;
+        cropOffsetY = 0;
+        document.getElementById("crop-zoom-slider").value = "1";
+        document.getElementById("crop-zoom-val").textContent = "100%";
+        const modal = document.getElementById("crop-modal");
+        modal.classList.remove("hidden");
+        modal.classList.add("flex");
+        drawCropCanvas();
+      };
+      img.onerror = function () {
+        showToast("Gagal memuat gambar ke cropper.");
+      };
+      img.src = src;
+    }
+
+    function setCropZoom(val) {
+      cropZoom = val;
+      document.getElementById("crop-zoom-val").textContent = Math.round(val * 100) + "%";
+      drawCropCanvas();
+    }
+
+    function rotateCrop(deg) {
+      cropRotation = (cropRotation + deg) % 360;
+      drawCropCanvas();
+    }
+
+    function resetCropTransform() {
+      cropZoom = 1;
+      cropRotation = 0;
+      cropOffsetX = 0;
+      cropOffsetY = 0;
+      document.getElementById("crop-zoom-slider").value = "1";
+      document.getElementById("crop-zoom-val").textContent = "100%";
+      drawCropCanvas();
+    }
+
+    function drawCropCanvas() {
+      const canvas = document.getElementById("crop-preview-canvas");
+      const vp = document.getElementById("crop-viewport");
+      if (!canvas || !vp || !cropImg) return;
+      const w = vp.clientWidth || 340;
+      const h = vp.clientHeight || 420;
+      canvas.width = w;
+      canvas.height = h;
+      const ctx = canvas.getContext("2d");
+      ctx.clearRect(0, 0, w, h);
+
+      const rad = (cropRotation * Math.PI) / 180;
+      const rot90 = Math.abs(cropRotation) % 180 === 90;
+      const iw = rot90 ? cropImg.height : cropImg.width;
+      const ih = rot90 ? cropImg.width : cropImg.height;
+      const scale = Math.max(w / iw, h / ih) * cropZoom;
+
+      ctx.save();
+      ctx.translate(w / 2 + cropOffsetX, h / 2 + cropOffsetY);
+      ctx.rotate(rad);
+      ctx.scale(scale, scale);
+      ctx.drawImage(cropImg, -cropImg.width / 2, -cropImg.height / 2);
+      ctx.restore();
+    }
+
+    function applyCrop() {
+      if (!cropImg) return;
+      const vp = document.getElementById("crop-viewport");
+      const vw = vp.clientWidth || 340;
+      const vh = vp.clientHeight || 420;
+      const outH = 1200;
+      const outW = Math.round((vw / vh) * outH);
+
+      const outCanvas = document.createElement("canvas");
+      outCanvas.width = outW;
+      outCanvas.height = outH;
+      const ctx = outCanvas.getContext("2d");
+
+      const rad = (cropRotation * Math.PI) / 180;
+      const rot90 = Math.abs(cropRotation) % 180 === 90;
+      const iw = rot90 ? cropImg.height : cropImg.width;
+      const ih = rot90 ? cropImg.width : cropImg.height;
+      const factor = outW / vw;
+      const scale = Math.max(vw / iw, vh / ih) * cropZoom * factor;
+
+      ctx.fillStyle = "#171717";
+      ctx.fillRect(0, 0, outW, outH);
+      ctx.save();
+      ctx.translate(outW / 2 + cropOffsetX * factor, outH / 2 + cropOffsetY * factor);
+      ctx.rotate(rad);
+      ctx.scale(scale, scale);
+      ctx.drawImage(cropImg, -cropImg.width / 2, -cropImg.height / 2);
+      ctx.restore();
+
+      const dataUrl = outCanvas.toDataURL("image/jpeg", 0.9);
+      if (cropSlot === 1) {
+        state.photo1 = dataUrl;
+        state.photo1Locked = true;
+      } else {
+        state.photo2 = dataUrl;
+        state.photo2Locked = true;
+      }
+      saveState();
+      renderDOM();
+      closeCropModal();
+      showToast("Hasil crop Foto " + cropSlot + " berhasil dikunci.");
+    }
+
+    function closeCropModal() {
+      const modal = document.getElementById("crop-modal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+
+    // ==================== LIGHTBOX ====================
+    function getGalleryItems() {
+      return [
+        {
+          img: sanitizeUrl(state.photo1, DEFAULT_PHOTO_1),
+          meta: "01 / PENGHARGAAN DUNIA · " + (document.getElementById("gal-1-year").textContent || "2008 – 2017"),
+          title: document.getElementById("gal-1-title").textContent || "Lima Gelar Ballon d'Or",
+          desc: "Penghargaan pemain terbaik dunia yang diraih lima kali sepanjang puncak karier di Inggris dan Spanyol."
+        },
+        {
+          img: sanitizeUrl(state.photo2, DEFAULT_PHOTO_2),
+          meta: "02 / REKOR KLUB · " + (document.getElementById("gal-2-year").textContent || "2009 – 2018"),
+          title: document.getElementById("gal-2-title").textContent || "450 Gol Bersama Real Madrid CF",
+          desc: "Pencetak gol terbanyak sepanjang masa klub dengan rasio gol di atas satu gol per pertandingan."
+        }
+      ];
+    }
+
+    function openLightbox(idx) {
+      const items = getGalleryItems();
+      lbIndex = (idx + items.length) % items.length;
+      const item = items[lbIndex];
+      document.getElementById("lb-img").src = item.img;
+      document.getElementById("lb-img").alt = item.title;
+      document.getElementById("lb-meta").textContent = item.meta;
+      document.getElementById("lb-title").textContent = item.title;
+      document.getElementById("lb-desc").textContent = item.desc;
+      const lb = document.getElementById("gallery-lightbox");
+      lb.classList.remove("hidden");
+      lb.classList.add("flex");
+    }
+
+    function stepLightbox(d) {
+      openLightbox(lbIndex + d);
+    }
+
+    function closeLightbox() {
+      const lb = document.getElementById("gallery-lightbox");
+      lb.classList.add("hidden");
+      lb.classList.remove("flex");
+    }
+
+    // ==================== LOCK & EXPORT STANDALONE HTML ====================
+    async function inlineAsset(url, fallbackImgId) {
+      if (!url || url.indexOf("data:") === 0) return url;
+      try {
+        const res = await fetch(url);
+        if (res.ok) {
+          const blob = await res.blob();
+          if (blob && blob.type && blob.type.indexOf("image/") === 0) {
+            return await new Promise(function (resolve) {
+              const r = new FileReader();
+              r.onloadend = function () { resolve(r.result || url); };
+              r.onerror = function () { resolve(url); };
+              r.readAsDataURL(blob);
+            });
+          }
+        }
+      } catch (e) {}
+
+      try {
+        const imgEl = fallbackImgId ? document.getElementById(fallbackImgId) : null;
+        if (imgEl && imgEl.complete && imgEl.naturalWidth > 0) {
+          const c = document.createElement("canvas");
+          c.width = imgEl.naturalWidth;
+          c.height = imgEl.naturalHeight;
+          const ctx = c.getContext("2d");
+          ctx.drawImage(imgEl, 0, 0);
+          return c.toDataURL("image/jpeg", 0.92);
+        }
+      } catch (e2) {}
+
+      return url;
+    }
+
+    async function lockAndExportWeb() {
+      try {
+        showToast("Mengunci gambar & mengekspor HTML...");
+        const docClone = document.documentElement.cloneNode(true);
+
+        const p1Inlined = await inlineAsset(sanitizeUrl(state.photo1, DEFAULT_PHOTO_1), "img-hero");
+        const p2Inlined = await inlineAsset(sanitizeUrl(state.photo2, DEFAULT_PHOTO_2), "img-tentang");
+
+        ["img-hero", "img-gallery-1"].forEach(function (id) {
+          const el = docClone.querySelector("#" + id);
+          if (el) {
+            el.setAttribute("src", p1Inlined);
+            el.removeAttribute("data-fallback-done");
+          }
+        });
+        ["img-tentang", "img-gallery-2"].forEach(function (id) {
+          const el = docClone.querySelector("#" + id);
+          if (el) {
+            el.setAttribute("src", p2Inlined);
+            el.removeAttribute("data-fallback-done");
+          }
+        });
+
+        const lbClone = docClone.querySelector("#gallery-lightbox");
+        if (lbClone) {
+          lbClone.classList.add("hidden");
+          lbClone.classList.remove("flex");
+        }
+
+        ["footer-editor-actions", "editor-drawer", "crop-modal", "studio-toast", "studio-lock-script"].forEach(function (id) {
+          const el = docClone.querySelector("#" + id);
+          if (el) el.remove();
+        });
+
+        docClone.querySelectorAll('script[src*="/@vite/"]').forEach(function (s) {
+          s.remove();
+        });
+
+        const gal1TitleEl = document.getElementById("gal-1-title");
+        const gal1YearEl = document.getElementById("gal-1-year");
+        const gal2TitleEl = document.getElementById("gal-2-title");
+        const gal2YearEl = document.getElementById("gal-2-year");
+
+        const exportedItems = [
+          {
+            img: p1Inlined,
+            meta: "01 / PENGHARGAAN DUNIA · " + ((gal1YearEl && gal1YearEl.textContent) || "2008 – 2017"),
+            title: (gal1TitleEl && gal1TitleEl.textContent) || "Lima Gelar Ballon d'Or",
+            desc: "Penghargaan pemain terbaik dunia yang diraih lima kali sepanjang puncak karier di Inggris dan Spanyol."
+          },
+          {
+            img: p2Inlined,
+            meta: "02 / REKOR KLUB · " + ((gal2YearEl && gal2YearEl.textContent) || "2009 – 2018"),
+            title: (gal2TitleEl && gal2TitleEl.textContent) || "450 Gol Bersama Real Madrid CF",
+            desc: "Pencetak gol terbanyak sepanjang masa klub dengan rasio gol di atas satu gol per pertandingan."
+          }
+        ];
+        const safeJson = JSON.stringify(exportedItems).replace(/</g, "\\u003c");
+
+        const standaloneScript = document.createElement("script");
+        standaloneScript.textContent = `
+          const GALLERY_ITEMS = ${safeJson};
+          let lbIdx = 0;
+          function handleImgFallback(imgEl) {
+            if (imgEl.dataset.fallbackDone === "1") return;
+            imgEl.dataset.fallbackDone = "1";
+            imgEl.style.opacity = "0.25";
+          }
+          function openLightbox(idx) {
+            lbIdx = (idx + GALLERY_ITEMS.length) % GALLERY_ITEMS.length;
+            const item = GALLERY_ITEMS[lbIdx];
+            document.getElementById("lb-img").src = item.img;
+            document.getElementById("lb-img").alt = item.title;
+            document.getElementById("lb-meta").textContent = item.meta;
+            document.getElementById("lb-title").textContent = item.title;
+            document.getElementById("lb-desc").textContent = item.desc;
+            const lb = document.getElementById("gallery-lightbox");
+            lb.classList.remove("hidden");
+            lb.classList.add("flex");
+          }
+          function stepLightbox(d) { openLightbox(lbIdx + d); }
+          function closeLightbox() {
+            const lb = document.getElementById("gallery-lightbox");
+            lb.classList.add("hidden");
+            lb.classList.remove("flex");
+          }
+          document.addEventListener("keydown", function(e) {
+            if (e.key === "Escape") closeLightbox();
+            else if (e.key === "ArrowLeft" && !document.getElementById("gallery-lightbox").classList.contains("hidden")) stepLightbox(-1);
+            else if (e.key === "ArrowRight" && !document.getElementById("gallery-lightbox").classList.contains("hidden")) stepLightbox(1);
+          });
+        `;
+        const bodyClone = docClone.querySelector("body");
+        if (bodyClone) bodyClone.appendChild(standaloneScript);
+
+        const outHtml = "<!DOCTYPE html>\n" + docClone.outerHTML;
+        const blob = new Blob([outHtml], { type: "text/html;charset=utf-8" });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        const slug = ((state.first + "-" + state.last).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")) || "portofolio";
+        a.href = url;
+        a.download = "Portofolio-" + slug + ".html";
+        a.style.display = "none";
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(function () {
+          URL.revokeObjectURL(url);
+        }, 1500);
+        showToast("File HTML dengan gambar terkunci berhasil diunduh.");
+      } catch (err) {
+        console.error("Export error:", err);
+        showToast("Gagal mengekspor HTML: " + (err && err.message ? err.message : "Terjadi kesalahan"));
+      }
+    }
+
+    // ==================== INIT ====================
+    (function init() {
+      const vp = document.getElementById("crop-viewport");
+      if (vp) {
+        vp.addEventListener("pointerdown", function (e) {
+          isDraggingCrop = true;
+          dragStartX = e.clientX - cropOffsetX;
+          dragStartY = e.clientY - cropOffsetY;
+          vp.setPointerCapture(e.pointerId);
+        });
+        vp.addEventListener("pointermove", function (e) {
+          if (!isDraggingCrop) return;
+          cropOffsetX = e.clientX - dragStartX;
+          cropOffsetY = e.clientY - dragStartY;
+          drawCropCanvas();
+        });
+        vp.addEventListener("pointerup", function () { isDraggingCrop = false; });
+        vp.addEventListener("pointercancel", function () { isDraggingCrop = false; });
+      }
+
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape") {
+          closeLightbox();
+          closeCropModal();
+          toggleEditor(false);
+        } else if (e.key === "ArrowLeft" && !document.getElementById("gallery-lightbox").classList.contains("hidden")) {
+          stepLightbox(-1);
+        } else if (e.key === "ArrowRight" && !document.getElementById("gallery-lightbox").classList.contains("hidden")) {
+          stepLightbox(1);
+        }
+      });
+
+      renderDOM();
+      syncStateToInputs();
+    })();
+  </script>
+</body>
+</html>

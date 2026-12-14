@@ -1,0 +1,8 @@
+{
+  "name": "Portofolio Editorial — Customizer & Cropper",
+  "description": "Portofolio editorial multi-profesi dengan Live Customizer, Photo Cropper interaktif (pan, zoom, rotasi, rasio), 5 preset bidang pekerjaan, biodata lengkap, dan ekspor HTML mandiri.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
